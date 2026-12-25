@@ -92,3 +92,5 @@ plaster: ['Усе, що й для свічок у склі: рівна пове�
 const CITIES = ['Київ', 'Львів', 'Одеса', 'Харків', 'Дніпро', 'Запоріжжя', 'Вінниця', 'Полтава', 'Чернігів', 'Черкаси', 'Житомир', 'Суми', 'Хмельницький', 'Рівне', 'Луцьк', 'Івано-Франківськ', 'Тернопіль', 'Ужгород', 'Чернівці', 'Кропивницький', 'Миколаїв', 'Херсон', 'Біла Церква', 'Бровари', 'Ірпінь', 'Кривий Ріг', 'Кременчук'];
 return { VOL, ml, ONE, SEASON, CARE, CATS, JARS, STOCK, STATUS, SHIP, PAY, PRODUCTS, NOTES, N, TIER, TIERH, FAM, STYLES, QUIZ, TYPES, CITIES, round100, tiers, analyse, heard };
 })();
+// Додаткові фото товарів: перше завжди береться з картки товару
+window.D.MORE = {'SV-015': ['img/n-ivy.jpg'], 'SV-013': ['img/n-orris.jpg'], 'SV-016': ['img/n-coffee.jpg', 'img/n-box.jpg'], 'SV-009': ['img/n-maple.jpg'], 'SV-007': ['img/n-wassail.jpg', 'img/n-burn.jpg'], 'SV-008': ['img/n-cottage.jpg'], 'SV-020': ['img/n-peony.jpg'], 'SV-031': ['img/n-crystal.jpg'], 'SV-032': ['img/n-marble.jpg'], 'SV-033': ['img/n-ball.jpg'], 'SV-034': ['img/n-stars.jpg'], 'SV-041': ['img/n-dgold.jpg']};
